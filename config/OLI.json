@@ -1,0 +1,37 @@
+[
+  {
+    "file": "rtcoef_landsat_8_oli_srf_ch01.txt",
+    "sha256": "0a38d10f61ee5b741ce66805fab47cbd371f4b6fb0aedc80175a5bce5d682b97",
+    "url": "https://nwp-saf.eumetsat.int/downloads/rtcoef_info/visir_srf/rtcoef_landsat_8_oli_srf/rtcoef_landsat_8_oli_srf_ch01.txt"
+  },
+  {
+    "file": "rtcoef_landsat_8_oli_srf_ch02.txt",
+    "sha256": "81d7d5ca153374387325e956fca2cdb3e84777545d3398a579f0f0e09290f297",
+    "url": "https://nwp-saf.eumetsat.int/downloads/rtcoef_info/visir_srf/rtcoef_landsat_8_oli_srf/rtcoef_landsat_8_oli_srf_ch02.txt"
+  },
+  {
+    "file": "rtcoef_landsat_8_oli_srf_ch03.txt",
+    "sha256": "90f4068f3e0dc6c1eab70a0d0e2a8943e7313f806db5cf9353bb96619297ec83",
+    "url": "https://nwp-saf.eumetsat.int/downloads/rtcoef_info/visir_srf/rtcoef_landsat_8_oli_srf/rtcoef_landsat_8_oli_srf_ch03.txt"
+  },
+  {
+    "file": "rtcoef_landsat_8_oli_srf_ch04.txt",
+    "sha256": "f9f814311a6ed4ec9e7fafb0bf961b8f177a0db88f4c2474302b2a09379555a8",
+    "url": "https://nwp-saf.eumetsat.int/downloads/rtcoef_info/visir_srf/rtcoef_landsat_8_oli_srf/rtcoef_landsat_8_oli_srf_ch04.txt"
+  },
+  {
+    "file": "rtcoef_landsat_8_oli_srf_ch05.txt",
+    "sha256": "6338e8efefc05e8d43f384f787b08ee8598c4d7a450f840e7d1ffb5b4d026419",
+    "url": "https://nwp-saf.eumetsat.int/downloads/rtcoef_info/visir_srf/rtcoef_landsat_8_oli_srf/rtcoef_landsat_8_oli_srf_ch05.txt"
+  },
+  {
+    "file": "rtcoef_landsat_8_oli_srf_ch06.txt",
+    "sha256": "784d46147d50b4777258d46643f0bd00ec21e20dfe95031b4a74d61e0116bf2f",
+    "url": "https://nwp-saf.eumetsat.int/downloads/rtcoef_info/visir_srf/rtcoef_landsat_8_oli_srf/rtcoef_landsat_8_oli_srf_ch06.txt"
+  },
+  {
+    "file": "rtcoef_landsat_8_oli_srf_ch07.txt",
+    "sha256": "7ec7ee268fcddc1e839924b60e30adf9fb8fcb42de3b94a089de50b32f08581f",
+    "url": "https://nwp-saf.eumetsat.int/downloads/rtcoef_info/visir_srf/rtcoef_landsat_8_oli_srf/rtcoef_landsat_8_oli_srf_ch07.txt"
+  }
+]
